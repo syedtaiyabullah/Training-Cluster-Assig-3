@@ -45,7 +45,7 @@ plt.ylabel('WCSS')
 plt.show()
 
 # At point 5, it forms an elbow(bend), so its the optimum no. of clusters
-kmeans = KMeans(n_clusters=7, init='k-means++', random_state=0)
+kmeans = KMeans(n_clusters=10, init='k-means++', random_state=0)
 
 # return a label for each data point based on their cluster
 Y = kmeans.fit_predict(X)
